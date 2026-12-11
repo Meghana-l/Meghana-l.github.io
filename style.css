@@ -402,7 +402,14 @@ section { padding: 110px 0; position: relative; }
 .exp-when { font-style: italic; font-size: 17px; color: var(--taupe); letter-spacing: 0.03em; }
 .exp-role { font-family: var(--serif); font-size: 28px; font-weight: 500; line-height: 1.15; }
 .exp-org { color: var(--clay); font-size: 18px; margin: 2px 0 8px; }
+.exp-org a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--camel-soft); }
+.exp-org a:hover { border-bottom-color: var(--clay); }
 .exp-what { font-size: 19px; color: var(--espresso-2); line-height: 1.5; }
+.exp-summary { font-size: 19px; color: var(--espresso-2); line-height: 1.5; margin-bottom: 8px; }
+.exp-bullets { margin: 0; padding-left: 20px; }
+.exp-bullets li { font-size: 19px; color: var(--espresso-2); line-height: 1.5; margin-bottom: 4px; }
+.exp-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.exp-tags span { font-size: 13px; color: var(--clay-dark); background: var(--cream-2); border: 1px solid var(--border); border-radius: 100px; padding: 4px 12px; }
 
 /* ============================================================
    MY WORK
